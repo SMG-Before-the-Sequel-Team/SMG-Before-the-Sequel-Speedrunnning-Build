@@ -9,7 +9,7 @@
 					<patch id="SMGBTS" />
 				</choice>
 			</option>
-			<option name="Practice? (Button Layout & 100% Save)">
+			<option name="Practice? (Button Layout + 100% Save)">
 				<choice name="Yes">
 					<patch id="SMGBTS2" />
 				</choice>
